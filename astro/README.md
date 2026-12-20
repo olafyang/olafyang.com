@@ -2,6 +2,8 @@
 
 Look at the [Astro documentation](https://docs.astro.build) to learn more.
 
+Node.js >=22.23.4 is required.
+
 ## Setup
 
 Make sure to install dependencies:
